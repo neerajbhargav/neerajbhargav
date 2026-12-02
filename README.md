@@ -20,4 +20,8 @@ I'm the sole AI engineer at Landair Advisors, a NYC commercial real estate broke
 
 **Writing:** [An Agent You Can't Measure Is One You Can't Trust](https://neerajbhargav.com/writing/eval-harness-trust) | [Forward-Deployed: Operating Five AI Systems End-to-End](https://neerajbhargav.com/writing/forward-deployed-five-systems)
 
+**2026 in code**
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=neerajbhargav&theme=0)](https://git-wrapped.com/profiles/neerajbhargav)
+
 [neerajbhargav.com](https://neerajbhargav.com) | [LinkedIn](https://www.linkedin.com/in/neerajbhargav) | [X](https://x.com/nebhron) | rondlanbr@gmail.com

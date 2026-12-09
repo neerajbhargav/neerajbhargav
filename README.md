@@ -24,4 +24,4 @@ I'm the sole AI engineer at Landair Advisors, a NYC commercial real estate broke
 
 [![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=neerajbhargav&theme=0)](https://git-wrapped.com/profiles/neerajbhargav)
 
-[neerajbhargav.com](https://neerajbhargav.com) | [LinkedIn](https://www.linkedin.com/in/neerajbhargav) | [X](https://x.com/nebhron) | rondlanbr@gmail.com
+[neerajbhargav.com](https://neerajbhargav.com) | [YC Work at a Startup profile](https://neerajbhargav.com/yc) | [LinkedIn](https://www.linkedin.com/in/neerajbhargav) | [X](https://x.com/nebhron) | rondlanbr@gmail.com

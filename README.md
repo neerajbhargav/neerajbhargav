@@ -14,10 +14,18 @@ I'm Head of AI and the only AI engineer at Landair Advisors, a NYC commercial re
 
 **Start here**
 
+- [nyc-property-agent](https://github.com/neerajbhargav/nyc-property-agent): ask Manhattan's deeds, building permits and tax lots in plain English. The agent writes read-only SQL behind a three-layer guard, stops itself at a cost limit, and answers with the query, the rows it read and a trace of every call. Recorded answers at [nyc-property-agent.vercel.app](https://nyc-property-agent.vercel.app).
 - [vibetter](https://github.com/neerajbhargav/vibetter): an MCP server for Claude Code and Cursor that machine-checks every file:line citation it parses. On 66 questions over three pinned open-source repos, its retrieval puts 79.8% of the answer-bearing lines in front of the model, where the first version put 0%. That is with no file named and a 60,000-character context.
 - [sidegig](https://github.com/neerajbhargav/sidegig): a free, open-source browser sidebar and new tab with your signed-in apps and an AI assistant. Its sign-in code detector went from 53.3% to 77.3% recall at 96.7% precision on a 330-email held-out set.
 - [splitter](https://github.com/neerajbhargav/splitter): shared expenses and personal finance, exact to the cent. I built it because Splitwise capped me at four expenses a day, and I use it from my phone's home screen. It enforces Postgres row-level security on every table and passes 341 offline tests.
 - [Four apps that live in a link](https://nebhron.vercel.app): Toolbench, PDF-OS, Crosstalk and Git Subway Map, single-file apps I built with Claude. Each opens from a link, and files stay on your device.
+- [deployership](https://github.com/neerajbhargav/deployership): 3D status cards for Mac apps and the people who build them. Every finish and figure is earned from public evidence (Homebrew, GitHub, the Mac App Store), with its source and date on the back of the card. Live at [deployership.vercel.app](https://deployership.vercel.app).
+
+**Small tools**
+
+- [claude-code-usage](https://github.com/neerajbhargav/claude-code-usage): a banner and status line for Claude Code with context-window fill, the 5-hour block reset clock and token totals, read from local transcripts.
+- [receipts](https://github.com/neerajbhargav/receipts): signed receipts for agent runs, a hash-chained, Ed25519-sealed log of what an agent did, with verify and replay.
+- [nebhron](https://github.com/neerajbhargav/nebhron): a marketplace and CLI for agent skills, MCP servers and curated harness bundles.
 
 **Writing:** [An Agent You Can't Measure Is One You Can't Trust](https://neerajbhargav.com/writing/eval-harness-trust) | [When Verification Is the Product](https://neerajbhargav.com/writing/cross-verification-product)
 

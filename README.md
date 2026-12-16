@@ -19,7 +19,7 @@ I'm Head of AI and the only AI engineer at Landair Advisors, a NYC commercial re
 - [splitter](https://github.com/neerajbhargav/splitter): shared expenses and personal finance, exact to the cent. I built it because Splitwise capped me at four expenses a day, and I use it from my phone's home screen. It enforces Postgres row-level security on every table and passes 341 offline tests.
 - [Four apps that live in a link](https://nebhron.vercel.app): Toolbench, PDF-OS, Crosstalk and Git Subway Map, single-file apps I built with Claude. Each opens from a link, and files stay on your device.
 
-**Writing:** [An Agent You Can't Measure Is One You Can't Trust](https://neerajbhargav.com/writing/eval-harness-trust) | [Forward-Deployed: Operating Five AI Systems End-to-End](https://neerajbhargav.com/writing/forward-deployed-five-systems)
+**Writing:** [An Agent You Can't Measure Is One You Can't Trust](https://neerajbhargav.com/writing/eval-harness-trust) | [When Verification Is the Product](https://neerajbhargav.com/writing/cross-verification-product)
 
 **2026 in code**
 

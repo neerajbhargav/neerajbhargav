@@ -14,6 +14,7 @@ I'm Head of AI and the only AI engineer at Landair Advisors, a NYC commercial re
 
 **Start here**
 
+- [retest](https://github.com/neerajbhargav/retest): replays Claude Code bug reports against any released version, with a script standing in for Claude, and names the release that broke or fixed each one. Of 32 fixes Anthropic asked users to check, 29 work, one covers half the report, and two don't fix what was reported.
 - [nyc-property-agent](https://github.com/neerajbhargav/nyc-property-agent): ask Manhattan's deeds, building permits and tax lots in plain English. The agent writes read-only SQL behind a three-layer guard, stops itself at a cost limit, and answers with the query, the rows it read and a trace of every call. Recorded answers at [nyc-property-agent.vercel.app](https://nyc-property-agent.vercel.app).
 - [vibetter](https://github.com/neerajbhargav/vibetter): an MCP server for Claude Code and Cursor that machine-checks every file:line citation it parses. On 66 questions over three pinned open-source repos, its retrieval puts 79.8% of the answer-bearing lines in front of the model, where the first version put 0%. That is with no file named and a 60,000-character context.
 - [sidegig](https://github.com/neerajbhargav/sidegig): a free, open-source browser sidebar and new tab with your signed-in apps and an AI assistant. Its sign-in code detector went from 53.3% to 77.3% recall at 96.7% precision on a 330-email held-out set.
